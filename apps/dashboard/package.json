@@ -1,0 +1,7 @@
+{
+  "name": "@allocator/dashboard",
+  "private": true,
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  }
+}

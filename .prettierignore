@@ -1,0 +1,11 @@
+node_modules/
+**/.next*/
+dist/
+build/
+coverage/
+results/raw.json
+results/raw.csv
+results/aggregated.csv
+apps/dashboard/public/data/
+apps/dashboard/next-env.d.ts
+package-lock.json

@@ -1,0 +1,14 @@
+**/node_modules/
+**/.next*/
+dist/
+build/
+coverage/
+.git/
+.github/
+tests/
+docs/
+results/raw.json
+results/raw.csv
+apps/dashboard/public/data/
+*.tsbuildinfo
+npm-debug.log*

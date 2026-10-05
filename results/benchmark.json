@@ -1,0 +1,491 @@
+{
+  "methodology": "Median of three minimum-duration timed samples after 1000 warm-up decisions per sample; fixed synthetic feasible VM snapshots.",
+  "nodeVersion": "v24.14.0",
+  "platform": "win32",
+  "architecture": "x64",
+  "warmupDecisionsPerSample": 10000,
+  "targetSampleDurationMs": 500,
+  "sampleCount": 5,
+  "results": [
+    {
+      "scheduler": "first-fit",
+      "vmCount": 10,
+      "sampleCount": 5,
+      "medianElapsedMs": 500.00030000000015,
+      "medianDecisionsPerSecond": 82679390.92824359,
+      "decisionChecksum": 512819233,
+      "samples": [
+        {
+          "elapsedMs": 500.0002,
+          "decisions": 32244576,
+          "decisionsPerSecond": 64489126.20434952,
+          "decisionChecksum": 370688486
+        },
+        {
+          "elapsedMs": 500.0003999999999,
+          "decisions": 42085312,
+          "decisionsPerSecond": 84170556.66355468,
+          "decisionChecksum": 2323034587
+        },
+        {
+          "elapsedMs": 500.0002000000002,
+          "decisions": 41339712,
+          "decisionsPerSecond": 82679390.92824359,
+          "decisionChecksum": 1505532679
+        },
+        {
+          "elapsedMs": 500.0003999999999,
+          "decisions": 30842752,
+          "decisionsPerSecond": 61685454.65163629,
+          "decisionChecksum": 1855815825
+        },
+        {
+          "elapsedMs": 500.00030000000015,
+          "decisions": 42349536,
+          "decisionsPerSecond": 84699021.18058726,
+          "decisionChecksum": 3051285386
+        }
+      ]
+    },
+    {
+      "scheduler": "best-fit",
+      "vmCount": 10,
+      "sampleCount": 5,
+      "medianElapsedMs": 500.0574999999999,
+      "medianDecisionsPerSecond": 690929.4904807,
+      "decisionChecksum": 1259386968,
+      "samples": [
+        {
+          "elapsedMs": 500.01049999999987,
+          "decisions": 345472,
+          "decisionsPerSecond": 690929.4904807,
+          "decisionChecksum": 902069817
+        },
+        {
+          "elapsedMs": 500.02689999999984,
+          "decisions": 451424,
+          "decisionsPerSecond": 902799.4293906991,
+          "decisionChecksum": 1811434070
+        },
+        {
+          "elapsedMs": 502.3112000000001,
+          "decisions": 210112,
+          "decisionsPerSecond": 418290.49402043986,
+          "decisionChecksum": 1612381947
+        },
+        {
+          "elapsedMs": 500.0574999999999,
+          "decisions": 351840,
+          "decisionsPerSecond": 703599.086105098,
+          "decisionChecksum": 2752685246
+        },
+        {
+          "elapsedMs": 500.0711000000001,
+          "decisions": 209376,
+          "decisionsPerSecond": 418692.4619319132,
+          "decisionChecksum": 3508852338
+        }
+      ]
+    },
+    {
+      "scheduler": "power-of-two-choices",
+      "vmCount": 10,
+      "sampleCount": 5,
+      "medianElapsedMs": 500.15390000000025,
+      "medianDecisionsPerSecond": 114679.29332803002,
+      "decisionChecksum": 1931495369,
+      "samples": [
+        {
+          "elapsedMs": 500.317,
+          "decisions": 57376,
+          "decisionsPerSecond": 114679.29332803002,
+          "decisionChecksum": 1012592863
+        },
+        {
+          "elapsedMs": 500.2091999999993,
+          "decisions": 43072,
+          "decisionsPerSecond": 86107.97242433777,
+          "decisionChecksum": 2184057941
+        },
+        {
+          "elapsedMs": 500.0702000000001,
+          "decisions": 67136,
+          "decisionsPerSecond": 134253.15085761956,
+          "decisionChecksum": 94427575
+        },
+        {
+          "elapsedMs": 500.15390000000025,
+          "decisions": 56864,
+          "decisionsPerSecond": 113693.00529297076,
+          "decisionChecksum": 1955188871
+        },
+        {
+          "elapsedMs": 500.1180000000004,
+          "decisions": 73824,
+          "decisionsPerSecond": 147613.16329346263,
+          "decisionChecksum": 3162352243
+        }
+      ]
+    },
+    {
+      "scheduler": "utility-balanced",
+      "vmCount": 10,
+      "sampleCount": 5,
+      "medianElapsedMs": 500.0683000000008,
+      "medianDecisionsPerSecond": 103540.58982700117,
+      "decisionChecksum": 4107553313,
+      "samples": [
+        {
+          "elapsedMs": 500.70600000000013,
+          "decisions": 37280,
+          "decisionsPerSecond": 74454.86972394977,
+          "decisionChecksum": 2986761940
+        },
+        {
+          "elapsedMs": 500.0676000000003,
+          "decisions": 72320,
+          "decisionsPerSecond": 144620.44731552285,
+          "decisionChecksum": 985467137
+        },
+        {
+          "elapsedMs": 500.0550999999996,
+          "decisions": 51776,
+          "decisionsPerSecond": 103540.58982700117,
+          "decisionChecksum": 1306856111
+        },
+        {
+          "elapsedMs": 500.0683000000008,
+          "decisions": 51648,
+          "decisionsPerSecond": 103281.89169359449,
+          "decisionChecksum": 599583363
+        },
+        {
+          "elapsedMs": 500.1723000000002,
+          "decisions": 54560,
+          "decisionsPerSecond": 109082.41020144455,
+          "decisionChecksum": 305593816
+        }
+      ]
+    },
+    {
+      "scheduler": "first-fit",
+      "vmCount": 100,
+      "sampleCount": 5,
+      "medianElapsedMs": 500.0009000000009,
+      "medianDecisionsPerSecond": 29849354.27116226,
+      "decisionChecksum": 2190181549,
+      "samples": [
+        {
+          "elapsedMs": 500.0007000000005,
+          "decisions": 12897440,
+          "decisionsPerSecond": 25794843.88721853,
+          "decisionChecksum": 3771074524
+        },
+        {
+          "elapsedMs": 500,
+          "decisions": 16571648,
+          "decisionsPerSecond": 33143296,
+          "decisionChecksum": 2798388301
+        },
+        {
+          "elapsedMs": 500.0012999999999,
+          "decisions": 18043840,
+          "decisionsPerSecond": 36087586.17227596,
+          "decisionChecksum": 176856787
+        },
+        {
+          "elapsedMs": 500.0671999999995,
+          "decisions": 12502720,
+          "decisionsPerSecond": 25002079.72048559,
+          "decisionChecksum": 4179671819
+        },
+        {
+          "elapsedMs": 500.0009000000009,
+          "decisions": 14924704,
+          "decisionsPerSecond": 29849354.27116226,
+          "decisionChecksum": 925606628
+        }
+      ]
+    },
+    {
+      "scheduler": "best-fit",
+      "vmCount": 100,
+      "sampleCount": 5,
+      "medianElapsedMs": 502.10889999999927,
+      "medianDecisionsPerSecond": 12089.69401560146,
+      "decisionChecksum": 2226676160,
+      "samples": [
+        {
+          "elapsedMs": 500.59040000000095,
+          "decisions": 5600,
+          "decisionsPerSecond": 11186.790637615082,
+          "decisionChecksum": 2121010898
+        },
+        {
+          "elapsedMs": 503.2621999999992,
+          "decisions": 5344,
+          "decisionsPerSecond": 10618.719228267111,
+          "decisionChecksum": 1144658458
+        },
+        {
+          "elapsedMs": 500.2608,
+          "decisions": 6048,
+          "decisionsPerSecond": 12089.69401560146,
+          "decisionChecksum": 3697073956
+        },
+        {
+          "elapsedMs": 503.52520000000004,
+          "decisions": 7040,
+          "decisionsPerSecond": 13981.425358651364,
+          "decisionChecksum": 1313668905
+        },
+        {
+          "elapsedMs": 502.10889999999927,
+          "decisions": 6144,
+          "decisionsPerSecond": 12236.389356970189,
+          "decisionChecksum": 754865413
+        }
+      ]
+    },
+    {
+      "scheduler": "power-of-two-choices",
+      "vmCount": 100,
+      "sampleCount": 5,
+      "medianElapsedMs": 500.59170000000086,
+      "medianDecisionsPerSecond": 23651.003869256234,
+      "decisionChecksum": 1700304386,
+      "samples": [
+        {
+          "elapsedMs": 500.59170000000086,
+          "decisions": 11296,
+          "decisionsPerSecond": 22565.29622844322,
+          "decisionChecksum": 2672920185
+        },
+        {
+          "elapsedMs": 500.46689999999944,
+          "decisions": 12096,
+          "decisionsPerSecond": 24169.43058571908,
+          "decisionChecksum": 1866635850
+        },
+        {
+          "elapsedMs": 500.7992000000013,
+          "decisions": 13216,
+          "decisionsPerSecond": 26389.818514087012,
+          "decisionChecksum": 2238809982
+        },
+        {
+          "elapsedMs": 500.0073999999986,
+          "decisions": 9024,
+          "decisionsPerSecond": 18047.732893553228,
+          "decisionChecksum": 1217414258
+        },
+        {
+          "elapsedMs": 500.6130000000012,
+          "decisions": 11840,
+          "decisionsPerSecond": 23651.003869256234,
+          "decisionChecksum": 1487554877
+        }
+      ]
+    },
+    {
+      "scheduler": "utility-balanced",
+      "vmCount": 100,
+      "sampleCount": 5,
+      "medianElapsedMs": 500.4499999999971,
+      "medianDecisionsPerSecond": 15090.418623239173,
+      "decisionChecksum": 3211991733,
+      "samples": [
+        {
+          "elapsedMs": 500.4499999999971,
+          "decisions": 7552,
+          "decisionsPerSecond": 15090.418623239173,
+          "decisionChecksum": 3346020537
+        },
+        {
+          "elapsedMs": 500.2504000000008,
+          "decisions": 7968,
+          "decisionsPerSecond": 15928.0232459584,
+          "decisionChecksum": 2771464232
+        },
+        {
+          "elapsedMs": 500.0624000000025,
+          "decisions": 7136,
+          "decisionsPerSecond": 14270.21907665916,
+          "decisionChecksum": 1013593986
+        },
+        {
+          "elapsedMs": 500.9945999999982,
+          "decisions": 10176,
+          "decisionsPerSecond": 20311.596172892954,
+          "decisionChecksum": 872553651
+        },
+        {
+          "elapsedMs": 500.67289999999775,
+          "decisions": 6656,
+          "decisionsPerSecond": 13294.108788392641,
+          "decisionChecksum": 3579459861
+        }
+      ]
+    },
+    {
+      "scheduler": "first-fit",
+      "vmCount": 1000,
+      "sampleCount": 5,
+      "medianElapsedMs": 500.00060000000303,
+      "medianDecisionsPerSecond": 26443888.668334078,
+      "decisionChecksum": 3587991519,
+      "samples": [
+        {
+          "elapsedMs": 500,
+          "decisions": 11991360,
+          "decisionsPerSecond": 23982720,
+          "decisionChecksum": 1823517127
+        },
+        {
+          "elapsedMs": 500.0002999999997,
+          "decisions": 18062432,
+          "decisionsPerSecond": 36124842.325094625,
+          "decisionChecksum": 3369432046
+        },
+        {
+          "elapsedMs": 500.0014999999985,
+          "decisions": 13221984,
+          "decisionsPerSecond": 26443888.668334078,
+          "decisionChecksum": 142500302
+        },
+        {
+          "elapsedMs": 500.0012999999999,
+          "decisions": 15499392,
+          "decisionsPerSecond": 30998703.40337116,
+          "decisionChecksum": 3562143665
+        },
+        {
+          "elapsedMs": 500.00060000000303,
+          "decisions": 11769728,
+          "decisionsPerSecond": 23539427.752686556,
+          "decisionChecksum": 2912297865
+        }
+      ]
+    },
+    {
+      "scheduler": "best-fit",
+      "vmCount": 1000,
+      "sampleCount": 5,
+      "medianElapsedMs": 513.6220999999932,
+      "medianDecisionsPerSecond": 950.7309437371285,
+      "decisionChecksum": 3688596492,
+      "samples": [
+        {
+          "elapsedMs": 513.8565000000017,
+          "decisions": 384,
+          "decisionsPerSecond": 747.2903427318691,
+          "decisionChecksum": 1382922137
+        },
+        {
+          "elapsedMs": 548.6928999999946,
+          "decisions": 544,
+          "decisionsPerSecond": 991.4471282570001,
+          "decisionChecksum": 2171191536
+        },
+        {
+          "elapsedMs": 504.8747000000003,
+          "decisions": 480,
+          "decisionsPerSecond": 950.7309437371285,
+          "decisionChecksum": 3146159090
+        },
+        {
+          "elapsedMs": 513.6220999999932,
+          "decisions": 480,
+          "decisionsPerSecond": 934.5392264079103,
+          "decisionChecksum": 3146159090
+        },
+        {
+          "elapsedMs": 513.5783000000083,
+          "decisions": 1024,
+          "decisionsPerSecond": 1993.8537122771415,
+          "decisionChecksum": 148894565
+        }
+      ]
+    },
+    {
+      "scheduler": "power-of-two-choices",
+      "vmCount": 1000,
+      "sampleCount": 5,
+      "medianElapsedMs": 505.9233999999997,
+      "medianDecisionsPerSecond": 3963.4246226156547,
+      "decisionChecksum": 515418476,
+      "samples": [
+        {
+          "elapsedMs": 503.12850000000617,
+          "decisions": 3872,
+          "decisionsPerSecond": 7695.847084790371,
+          "decisionChecksum": 1681459370
+        },
+        {
+          "elapsedMs": 500.5771999999997,
+          "decisions": 1984,
+          "decisionsPerSecond": 3963.4246226156547,
+          "decisionChecksum": 1772304144
+        },
+        {
+          "elapsedMs": 508.56080000000657,
+          "decisions": 2144,
+          "decisionsPerSecond": 4215.81844294718,
+          "decisionChecksum": 2580169641
+        },
+        {
+          "elapsedMs": 505.9233999999997,
+          "decisions": 1248,
+          "decisionsPerSecond": 2466.7765910807857,
+          "decisionChecksum": 1797593495
+        },
+        {
+          "elapsedMs": 514.7047999999922,
+          "decisions": 1056,
+          "decisionsPerSecond": 2051.6614572081235,
+          "decisionChecksum": 3788360936
+        }
+      ]
+    },
+    {
+      "scheduler": "utility-balanced",
+      "vmCount": 1000,
+      "sampleCount": 5,
+      "medianElapsedMs": 507.00419999999576,
+      "medianDecisionsPerSecond": 2103.567219729587,
+      "decisionChecksum": 3027502249,
+      "samples": [
+        {
+          "elapsedMs": 505.2694999999949,
+          "decisions": 768,
+          "decisionsPerSecond": 1519.9809210728288,
+          "decisionChecksum": 2958013565
+        },
+        {
+          "elapsedMs": 502.0043999999907,
+          "decisions": 1056,
+          "decisionsPerSecond": 2103.567219729587,
+          "decisionChecksum": 1963130112
+        },
+        {
+          "elapsedMs": 507.00419999999576,
+          "decisions": 1152,
+          "decisionsPerSecond": 2272.1705263980252,
+          "decisionChecksum": 1169401105
+        },
+        {
+          "elapsedMs": 507.11470000000554,
+          "decisions": 1216,
+          "decisionsPerSecond": 2397.879611851099,
+          "decisionChecksum": 2001177083
+        },
+        {
+          "elapsedMs": 511.3713999999745,
+          "decisions": 608,
+          "decisionsPerSecond": 1188.9597267270526,
+          "decisionChecksum": 1137533246
+        }
+      ]
+    }
+  ]
+}

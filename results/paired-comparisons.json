@@ -1,0 +1,2918 @@
+[
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.5,
+    "queuePolicy": "fifo",
+    "treatment": "utility-balanced",
+    "baseline": "first-fit",
+    "metric": "responseTimeMs.p95",
+    "utilityMinusBaseline": {
+      "mean": -258.03333333333336,
+      "lower95": -274.17547813570957,
+      "upper95": -241.89118853095715,
+      "effectSizeCohensDz": -5.968253465792199,
+      "tStatistic": -32.68947052122775,
+      "pValueApprox": 1e-16,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.5,
+    "queuePolicy": "fifo",
+    "treatment": "utility-balanced",
+    "baseline": "first-fit",
+    "metric": "taskAttributedCostUsd",
+    "utilityMinusBaseline": {
+      "mean": 0.005075426147460912,
+      "lower95": 0.004903733098004421,
+      "upper95": 0.005247119196917402,
+      "effectSizeCohensDz": 11.037036619273334,
+      "tStatistic": 60.45233924386563,
+      "pValueApprox": 1e-16,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.5,
+    "queuePolicy": "fifo",
+    "treatment": "utility-balanced",
+    "baseline": "first-fit",
+    "metric": "sloViolationRate",
+    "utilityMinusBaseline": {
+      "mean": -0.00021890880137465107,
+      "lower95": -0.000587809700003629,
+      "upper95": 0.00014999209725432677,
+      "effectSizeCohensDz": -0.22155736675678836,
+      "tStatistic": -1.213519675541382,
+      "pValueApprox": 0.2249313290401611,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.5,
+    "queuePolicy": "fifo",
+    "treatment": "utility-balanced",
+    "baseline": "random",
+    "metric": "responseTimeMs.p95",
+    "utilityMinusBaseline": {
+      "mean": -295.43333333333334,
+      "lower95": -311.95463476909276,
+      "upper95": -278.9120318975739,
+      "effectSizeCohensDz": -6.676485720342628,
+      "tStatistic": -36.568618338927855,
+      "pValueApprox": 1e-16,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.5,
+    "queuePolicy": "fifo",
+    "treatment": "utility-balanced",
+    "baseline": "random",
+    "metric": "taskAttributedCostUsd",
+    "utilityMinusBaseline": {
+      "mean": 0.003826588020833313,
+      "lower95": 0.0036392238473339153,
+      "upper95": 0.004013952194332711,
+      "effectSizeCohensDz": 7.625315911974873,
+      "tStatistic": 41.76557533091715,
+      "pValueApprox": 1e-16,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.5,
+    "queuePolicy": "fifo",
+    "treatment": "utility-balanced",
+    "baseline": "random",
+    "metric": "sloViolationRate",
+    "utilityMinusBaseline": {
+      "mean": -0.0008157153616238144,
+      "lower95": -0.0011737406056156457,
+      "upper95": -0.0004576901176319832,
+      "effectSizeCohensDz": -0.8506632610832128,
+      "tStatistic": -4.659274569361822,
+      "pValueApprox": 0.0000031767736494714427,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.5,
+    "queuePolicy": "fifo",
+    "treatment": "utility-balanced",
+    "baseline": "round-robin",
+    "metric": "responseTimeMs.p95",
+    "utilityMinusBaseline": {
+      "mean": -300.8333333333333,
+      "lower95": -316.7465236260479,
+      "upper95": -284.9201430406187,
+      "effectSizeCohensDz": -7.058320662634393,
+      "tStatistic": -38.660014450296686,
+      "pValueApprox": 1e-16,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.5,
+    "queuePolicy": "fifo",
+    "treatment": "utility-balanced",
+    "baseline": "round-robin",
+    "metric": "taskAttributedCostUsd",
+    "utilityMinusBaseline": {
+      "mean": 0.0038251512264901566,
+      "lower95": 0.0036708299183191412,
+      "upper95": 0.0039794725346611725,
+      "effectSizeCohensDz": 9.254551966027883,
+      "tStatistic": 50.689268713972545,
+      "pValueApprox": 1e-16,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.5,
+    "queuePolicy": "fifo",
+    "treatment": "utility-balanced",
+    "baseline": "round-robin",
+    "metric": "sloViolationRate",
+    "utilityMinusBaseline": {
+      "mean": -0.0009974466760297224,
+      "lower95": -0.0014950871381412723,
+      "upper95": -0.0004998062139181726,
+      "effectSizeCohensDz": -0.7483533164995922,
+      "tStatistic": -4.098899924306297,
+      "pValueApprox": 0.000041534336791215765,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.5,
+    "queuePolicy": "fifo",
+    "treatment": "utility-balanced",
+    "baseline": "least-loaded",
+    "metric": "responseTimeMs.p95",
+    "utilityMinusBaseline": {
+      "mean": -307.03333333333336,
+      "lower95": -320.4935584716772,
+      "upper95": -293.5731081949895,
+      "effectSizeCohensDz": -8.516592908029741,
+      "tStatistic": -46.6473004881641,
+      "pValueApprox": 1e-16,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.5,
+    "queuePolicy": "fifo",
+    "treatment": "utility-balanced",
+    "baseline": "least-loaded",
+    "metric": "taskAttributedCostUsd",
+    "utilityMinusBaseline": {
+      "mean": 0.002590032432544832,
+      "lower95": 0.002413388911126643,
+      "upper95": 0.0027666759539630207,
+      "effectSizeCohensDz": 5.47444596536768,
+      "tStatistic": 29.984775450750238,
+      "pValueApprox": 1e-16,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.5,
+    "queuePolicy": "fifo",
+    "treatment": "utility-balanced",
+    "baseline": "least-loaded",
+    "metric": "sloViolationRate",
+    "utilityMinusBaseline": {
+      "mean": -0.0013851319787868972,
+      "lower95": -0.0019137669802766146,
+      "upper95": -0.0008564969772971799,
+      "effectSizeCohensDz": -0.9782907026462636,
+      "tStatistic": -5.358318856369375,
+      "pValueApprox": 8.418406505228404e-8,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.5,
+    "queuePolicy": "fifo",
+    "treatment": "utility-balanced",
+    "baseline": "best-fit",
+    "metric": "responseTimeMs.p95",
+    "utilityMinusBaseline": {
+      "mean": -205.2,
+      "lower95": -224.63928641256888,
+      "upper95": -185.7607135874311,
+      "effectSizeCohensDz": -3.9412113321799205,
+      "tStatistic": -21.586903505299286,
+      "pValueApprox": 1e-16,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.5,
+    "queuePolicy": "fifo",
+    "treatment": "utility-balanced",
+    "baseline": "best-fit",
+    "metric": "taskAttributedCostUsd",
+    "utilityMinusBaseline": {
+      "mean": 0.0005422036588541874,
+      "lower95": 0.0003078515176611306,
+      "upper95": 0.0007765558000472441,
+      "effectSizeCohensDz": 0.8638258636525938,
+      "tStatistic": 4.731369112789077,
+      "pValueApprox": 0.000002232781914468518,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.5,
+    "queuePolicy": "fifo",
+    "treatment": "utility-balanced",
+    "baseline": "best-fit",
+    "metric": "sloViolationRate",
+    "utilityMinusBaseline": {
+      "mean": 0.00013655636807703424,
+      "lower95": -0.0003276986361647364,
+      "upper95": 0.0006008113723188048,
+      "effectSizeCohensDz": 0.10982167133617635,
+      "tStatistic": 0.601518066937423,
+      "pValueApprox": 0.5474948849205012,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.5,
+    "queuePolicy": "fifo",
+    "treatment": "utility-balanced",
+    "baseline": "power-of-two",
+    "metric": "responseTimeMs.p95",
+    "utilityMinusBaseline": {
+      "mean": -307.93333333333334,
+      "lower95": -327.6660355064682,
+      "upper95": -288.2006311601985,
+      "effectSizeCohensDz": -5.826433943713022,
+      "tStatistic": -31.912693007854074,
+      "pValueApprox": 1e-16,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.5,
+    "queuePolicy": "fifo",
+    "treatment": "utility-balanced",
+    "baseline": "power-of-two",
+    "metric": "taskAttributedCostUsd",
+    "utilityMinusBaseline": {
+      "mean": 0.003166129474645537,
+      "lower95": 0.0029987284722992323,
+      "upper95": 0.0033335304769918418,
+      "effectSizeCohensDz": 7.0616030584857175,
+      "tStatistic": 38.677992872801,
+      "pValueApprox": 1e-16,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.5,
+    "queuePolicy": "fifo",
+    "treatment": "utility-balanced",
+    "baseline": "power-of-two",
+    "metric": "sloViolationRate",
+    "utilityMinusBaseline": {
+      "mean": -0.0009286750768683499,
+      "lower95": -0.0013502634615163726,
+      "upper95": -0.0005070866922203272,
+      "effectSizeCohensDz": -0.8224468440739421,
+      "tStatistic": -4.504726888482321,
+      "pValueApprox": 0.000006651993134987322,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.5,
+    "queuePolicy": "fifo",
+    "treatment": "utility-balanced",
+    "baseline": "kubernetes-filter-score",
+    "metric": "responseTimeMs.p95",
+    "utilityMinusBaseline": {
+      "mean": -260.8333333333333,
+      "lower95": -279.23861627070727,
+      "upper95": -242.42805039595936,
+      "effectSizeCohensDz": -5.291189045099661,
+      "tStatistic": -28.98103596025304,
+      "pValueApprox": 1e-16,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.5,
+    "queuePolicy": "fifo",
+    "treatment": "utility-balanced",
+    "baseline": "kubernetes-filter-score",
+    "metric": "taskAttributedCostUsd",
+    "utilityMinusBaseline": {
+      "mean": 0.005225621658890321,
+      "lower95": 0.005062207070207954,
+      "upper95": 0.005389036247572689,
+      "effectSizeCohensDz": 11.939326337586735,
+      "tStatistic": 65.39438356511795,
+      "pValueApprox": 1e-16,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.5,
+    "queuePolicy": "fifo",
+    "treatment": "utility-balanced",
+    "baseline": "kubernetes-filter-score",
+    "metric": "sloViolationRate",
+    "utilityMinusBaseline": {
+      "mean": -0.0014315861612233713,
+      "lower95": -0.00184671031493249,
+      "upper95": -0.0010164620075142528,
+      "effectSizeCohensDz": -1.2875739255428247,
+      "tStatistic": -7.052332834752822,
+      "pValueApprox": 1.7710277688820497e-12,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.5,
+    "queuePolicy": "fifo",
+    "treatment": "utility-balanced",
+    "baseline": "utility-latency-first",
+    "metric": "responseTimeMs.p95",
+    "utilityMinusBaseline": {
+      "mean": 9.033333333333333,
+      "lower95": -4.289051669143307,
+      "upper95": 22.355718335809975,
+      "effectSizeCohensDz": 0.2531621300041215,
+      "tStatistic": 1.3866260930931278,
+      "pValueApprox": 0.1655559217912197,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.5,
+    "queuePolicy": "fifo",
+    "treatment": "utility-balanced",
+    "baseline": "utility-latency-first",
+    "metric": "taskAttributedCostUsd",
+    "utilityMinusBaseline": {
+      "mean": -0.0010476539990234434,
+      "lower95": -0.0011546761486075493,
+      "upper95": -0.0009406318494393373,
+      "effectSizeCohensDz": -3.654911709893983,
+      "tStatistic": -20.01877589198712,
+      "pValueApprox": 1e-16,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.5,
+    "queuePolicy": "fifo",
+    "treatment": "utility-balanced",
+    "baseline": "utility-latency-first",
+    "metric": "sloViolationRate",
+    "utilityMinusBaseline": {
+      "mean": 0.00009328152734132012,
+      "lower95": -0.00015526564368958611,
+      "upper95": 0.00034182869837222634,
+      "effectSizeCohensDz": 0.1401262529844036,
+      "tStatistic": 0.7675030965823344,
+      "pValueApprox": 0.44278232108242066,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.5,
+    "queuePolicy": "fifo",
+    "treatment": "utility-balanced",
+    "baseline": "utility-cost-first",
+    "metric": "responseTimeMs.p95",
+    "utilityMinusBaseline": {
+      "mean": -396.43333333333334,
+      "lower95": -416.17742061454254,
+      "upper95": -376.68924605212413,
+      "effectSizeCohensDz": -7.4966250008169695,
+      "tStatistic": -41.06070618104639,
+      "pValueApprox": 1e-16,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.5,
+    "queuePolicy": "fifo",
+    "treatment": "utility-balanced",
+    "baseline": "utility-cost-first",
+    "metric": "taskAttributedCostUsd",
+    "utilityMinusBaseline": {
+      "mean": 0.015155358287941258,
+      "lower95": 0.014920066621995421,
+      "upper95": 0.015390649953887095,
+      "effectSizeCohensDz": 24.048741174887617,
+      "tStatistic": 131.7203802108924,
+      "pValueApprox": 1e-16,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.5,
+    "queuePolicy": "fifo",
+    "treatment": "utility-balanced",
+    "baseline": "utility-cost-first",
+    "metric": "sloViolationRate",
+    "utilityMinusBaseline": {
+      "mean": -0.000762568260954295,
+      "lower95": -0.0012547030621986896,
+      "upper95": -0.0002704334597099005,
+      "effectSizeCohensDz": -0.5785319299250515,
+      "tStatistic": -3.1687498825694878,
+      "pValueApprox": 0.0015310920747548806,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.5,
+    "queuePolicy": "backfill",
+    "treatment": "utility-balanced",
+    "baseline": "first-fit",
+    "metric": "responseTimeMs.p95",
+    "utilityMinusBaseline": {
+      "mean": -260.6666666666667,
+      "lower95": -275.94279836343003,
+      "upper95": -245.3905349699033,
+      "effectSizeCohensDz": -6.370958696465976,
+      "tStatistic": -34.89517790988124,
+      "pValueApprox": 1e-16,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.5,
+    "queuePolicy": "backfill",
+    "treatment": "utility-balanced",
+    "baseline": "first-fit",
+    "metric": "taskAttributedCostUsd",
+    "utilityMinusBaseline": {
+      "mean": 0.005057668742223646,
+      "lower95": 0.004894415399954468,
+      "upper95": 0.0052209220844928236,
+      "effectSizeCohensDz": 11.567006643170377,
+      "tStatistic": 63.35510461276526,
+      "pValueApprox": 1e-16,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.5,
+    "queuePolicy": "backfill",
+    "treatment": "utility-balanced",
+    "baseline": "first-fit",
+    "metric": "sloViolationRate",
+    "utilityMinusBaseline": {
+      "mean": -0.000172301752396831,
+      "lower95": -0.0005094337784807112,
+      "upper95": 0.00016483027368704919,
+      "effectSizeCohensDz": -0.19081933098484297,
+      "tStatistic": -1.0451605198844298,
+      "pValueApprox": 0.2959488402296624,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.5,
+    "queuePolicy": "backfill",
+    "treatment": "utility-balanced",
+    "baseline": "random",
+    "metric": "responseTimeMs.p95",
+    "utilityMinusBaseline": {
+      "mean": -301.2,
+      "lower95": -320.0397875494403,
+      "upper95": -282.3602124505597,
+      "effectSizeCohensDz": -5.969138439949477,
+      "tStatistic": -32.69431772431525,
+      "pValueApprox": 1e-16,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.5,
+    "queuePolicy": "backfill",
+    "treatment": "utility-balanced",
+    "baseline": "random",
+    "metric": "taskAttributedCostUsd",
+    "utilityMinusBaseline": {
+      "mean": 0.003831422560402188,
+      "lower95": 0.0036917024519880124,
+      "upper95": 0.003971142668816364,
+      "effectSizeCohensDz": 10.238440792827548,
+      "tStatistic": 56.07824975912726,
+      "pValueApprox": 1e-16,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.5,
+    "queuePolicy": "backfill",
+    "treatment": "utility-balanced",
+    "baseline": "random",
+    "metric": "sloViolationRate",
+    "utilityMinusBaseline": {
+      "mean": -0.0004552240999256721,
+      "lower95": -0.0007565022720029714,
+      "upper95": -0.0001539459278483728,
+      "effectSizeCohensDz": -0.5641443762244486,
+      "tStatistic": -3.0899460054781156,
+      "pValueApprox": 0.002002065493406535,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.5,
+    "queuePolicy": "backfill",
+    "treatment": "utility-balanced",
+    "baseline": "round-robin",
+    "metric": "responseTimeMs.p95",
+    "utilityMinusBaseline": {
+      "mean": -304.2,
+      "lower95": -323.84565796460043,
+      "upper95": -284.55434203539954,
+      "effectSizeCohensDz": -5.781297470239943,
+      "tStatistic": -31.66547036097969,
+      "pValueApprox": 1e-16,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.5,
+    "queuePolicy": "backfill",
+    "treatment": "utility-balanced",
+    "baseline": "round-robin",
+    "metric": "taskAttributedCostUsd",
+    "utilityMinusBaseline": {
+      "mean": 0.0038667512707971654,
+      "lower95": 0.003723242923439574,
+      "upper95": 0.004010259618154757,
+      "effectSizeCohensDz": 10.06008751544378,
+      "tStatistic": 55.10136862684659,
+      "pValueApprox": 1e-16,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.5,
+    "queuePolicy": "backfill",
+    "treatment": "utility-balanced",
+    "baseline": "round-robin",
+    "metric": "sloViolationRate",
+    "utilityMinusBaseline": {
+      "mean": -0.0006419016329572752,
+      "lower95": -0.0009895569714514132,
+      "upper95": -0.0002942462944631372,
+      "effectSizeCohensDz": -0.6893698142127818,
+      "tStatistic": -3.77583397707486,
+      "pValueApprox": 0.00015952474529301597,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.5,
+    "queuePolicy": "backfill",
+    "treatment": "utility-balanced",
+    "baseline": "least-loaded",
+    "metric": "responseTimeMs.p95",
+    "utilityMinusBaseline": {
+      "mean": -313.3666666666667,
+      "lower95": -330.4939097440004,
+      "upper95": -296.23942358933294,
+      "effectSizeCohensDz": -6.831216058667073,
+      "tStatistic": -37.4161113052349,
+      "pValueApprox": 1e-16,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.5,
+    "queuePolicy": "backfill",
+    "treatment": "utility-balanced",
+    "baseline": "least-loaded",
+    "metric": "taskAttributedCostUsd",
+    "utilityMinusBaseline": {
+      "mean": 0.002554871955475989,
+      "lower95": 0.002413248673543408,
+      "upper95": 0.00269649523740857,
+      "effectSizeCohensDz": 6.735458579791003,
+      "tStatistic": 36.89162599293242,
+      "pValueApprox": 1e-16,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.5,
+    "queuePolicy": "backfill",
+    "treatment": "utility-balanced",
+    "baseline": "least-loaded",
+    "metric": "sloViolationRate",
+    "utilityMinusBaseline": {
+      "mean": -0.0007998259551256271,
+      "lower95": -0.001154587432572391,
+      "upper95": -0.0004450644776788632,
+      "effectSizeCohensDz": -0.8417666654461728,
+      "tStatistic": -4.610545908207733,
+      "pValueApprox": 0.000004020341208832434,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.5,
+    "queuePolicy": "backfill",
+    "treatment": "utility-balanced",
+    "baseline": "best-fit",
+    "metric": "responseTimeMs.p95",
+    "utilityMinusBaseline": {
+      "mean": -208.2,
+      "lower95": -226.22669156601097,
+      "upper95": -190.173308433989,
+      "effectSizeCohensDz": -4.312184975493372,
+      "tStatistic": -23.618809832125816,
+      "pValueApprox": 1e-16,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.5,
+    "queuePolicy": "backfill",
+    "treatment": "utility-balanced",
+    "baseline": "best-fit",
+    "metric": "taskAttributedCostUsd",
+    "utilityMinusBaseline": {
+      "mean": 0.0003213867046440865,
+      "lower95": 0.00008324878347444413,
+      "upper95": 0.0005595246258137289,
+      "effectSizeCohensDz": 0.5038856999552284,
+      "tStatistic": 2.7598956426975847,
+      "pValueApprox": 0.005782095896694317,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.5,
+    "queuePolicy": "backfill",
+    "treatment": "utility-balanced",
+    "baseline": "best-fit",
+    "metric": "sloViolationRate",
+    "utilityMinusBaseline": {
+      "mean": -0.0000010092619450099028,
+      "lower95": -0.00039716701285624247,
+      "upper95": 0.00039514848896622266,
+      "effectSizeCohensDz": -0.0009511925185053659,
+      "tStatistic": -0.00520989598915539,
+      "pValueApprox": 0.9958430973120209,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.5,
+    "queuePolicy": "backfill",
+    "treatment": "utility-balanced",
+    "baseline": "power-of-two",
+    "metric": "responseTimeMs.p95",
+    "utilityMinusBaseline": {
+      "mean": -315.6666666666667,
+      "lower95": -334.2148430577017,
+      "upper95": -297.11849027563164,
+      "effectSizeCohensDz": -6.354189929454028,
+      "tStatistic": -34.80333159034132,
+      "pValueApprox": 1e-16,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.5,
+    "queuePolicy": "backfill",
+    "treatment": "utility-balanced",
+    "baseline": "power-of-two",
+    "metric": "taskAttributedCostUsd",
+    "utilityMinusBaseline": {
+      "mean": 0.003110563067491325,
+      "lower95": 0.0029714994511475237,
+      "upper95": 0.003249626683835126,
+      "effectSizeCohensDz": 8.351378692608868,
+      "tStatistic": 45.742384962098804,
+      "pValueApprox": 1e-16,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.5,
+    "queuePolicy": "backfill",
+    "treatment": "utility-balanced",
+    "baseline": "power-of-two",
+    "metric": "sloViolationRate",
+    "utilityMinusBaseline": {
+      "mean": -0.0007012716286759127,
+      "lower95": -0.001007775990823804,
+      "upper95": -0.0003947672665280216,
+      "effectSizeCohensDz": -0.8542447025030709,
+      "tStatistic": -4.6788909319022185,
+      "pValueApprox": 0.0000028875752486889894,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.5,
+    "queuePolicy": "backfill",
+    "treatment": "utility-balanced",
+    "baseline": "kubernetes-filter-score",
+    "metric": "responseTimeMs.p95",
+    "utilityMinusBaseline": {
+      "mean": -261.46666666666664,
+      "lower95": -279.68020460517675,
+      "upper95": -243.25312872815653,
+      "effectSizeCohensDz": -5.3598754827018364,
+      "tStatistic": -29.357247072946866,
+      "pValueApprox": 1e-16,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.5,
+    "queuePolicy": "backfill",
+    "treatment": "utility-balanced",
+    "baseline": "kubernetes-filter-score",
+    "metric": "taskAttributedCostUsd",
+    "utilityMinusBaseline": {
+      "mean": 0.005205668228624131,
+      "lower95": 0.005038847231802597,
+      "upper95": 0.005372489225445665,
+      "effectSizeCohensDz": 11.650872749260698,
+      "tStatistic": 63.81445819392315,
+      "pValueApprox": 1e-16,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.5,
+    "queuePolicy": "backfill",
+    "treatment": "utility-balanced",
+    "baseline": "kubernetes-filter-score",
+    "metric": "sloViolationRate",
+    "utilityMinusBaseline": {
+      "mean": -0.0007566123544547144,
+      "lower95": -0.0013047872075367078,
+      "upper95": -0.00020843750137272102,
+      "effectSizeCohensDz": -0.5153318734591843,
+      "tStatistic": -2.8225889169499303,
+      "pValueApprox": 0.004763885563500825,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.5,
+    "queuePolicy": "backfill",
+    "treatment": "utility-balanced",
+    "baseline": "utility-latency-first",
+    "metric": "responseTimeMs.p95",
+    "utilityMinusBaseline": {
+      "mean": 13.266666666666667,
+      "lower95": 0.24334485862902788,
+      "upper95": 26.28998847470431,
+      "effectSizeCohensDz": 0.38034063757143416,
+      "tStatistic": 2.083211467337714,
+      "pValueApprox": 0.037231823945619524,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.5,
+    "queuePolicy": "backfill",
+    "treatment": "utility-balanced",
+    "baseline": "utility-latency-first",
+    "metric": "taskAttributedCostUsd",
+    "utilityMinusBaseline": {
+      "mean": -0.0010481982877604194,
+      "lower95": -0.0011472744329329933,
+      "upper95": -0.0009491221425878456,
+      "effectSizeCohensDz": -3.950090357124845,
+      "tStatistic": -21.635535927809155,
+      "pValueApprox": 1e-16,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.5,
+    "queuePolicy": "backfill",
+    "treatment": "utility-balanced",
+    "baseline": "utility-latency-first",
+    "metric": "sloViolationRate",
+    "utilityMinusBaseline": {
+      "mean": -0.00010198147120639897,
+      "lower95": -0.00030267242419700655,
+      "upper95": 0.0000987094817842086,
+      "effectSizeCohensDz": -0.189725699477497,
+      "tStatistic": -1.0391704534227122,
+      "pValueApprox": 0.29872551837041095,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.5,
+    "queuePolicy": "backfill",
+    "treatment": "utility-balanced",
+    "baseline": "utility-cost-first",
+    "metric": "responseTimeMs.p95",
+    "utilityMinusBaseline": {
+      "mean": -400.8333333333333,
+      "lower95": -420.06795349648917,
+      "upper95": -381.59871317017746,
+      "effectSizeCohensDz": -7.780596631767064,
+      "tStatistic": -42.61608286067538,
+      "pValueApprox": 1e-16,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.5,
+    "queuePolicy": "backfill",
+    "treatment": "utility-balanced",
+    "baseline": "utility-cost-first",
+    "metric": "taskAttributedCostUsd",
+    "utilityMinusBaseline": {
+      "mean": 0.0151789780915437,
+      "lower95": 0.014958656584865416,
+      "upper95": 0.015399299598221986,
+      "effectSizeCohensDz": 25.72280504838817,
+      "tStatistic": 140.88960567309968,
+      "pValueApprox": 1e-16,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.5,
+    "queuePolicy": "backfill",
+    "treatment": "utility-balanced",
+    "baseline": "utility-cost-first",
+    "metric": "sloViolationRate",
+    "utilityMinusBaseline": {
+      "mean": -0.00032669737437560856,
+      "lower95": -0.0006888680253589825,
+      "upper95": 0.00003547327660776545,
+      "effectSizeCohensDz": -0.3367945656897031,
+      "tStatistic": -1.8446998087340585,
+      "pValueApprox": 0.06508109942285589,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.8,
+    "queuePolicy": "fifo",
+    "treatment": "utility-balanced",
+    "baseline": "first-fit",
+    "metric": "responseTimeMs.p95",
+    "utilityMinusBaseline": {
+      "mean": -65.03333333333333,
+      "lower95": -102.47767870963764,
+      "upper95": -27.588987957029026,
+      "effectSizeCohensDz": -0.6484589029872098,
+      "tStatistic": -3.5517556878114895,
+      "pValueApprox": 0.0003827511010356943,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.8,
+    "queuePolicy": "fifo",
+    "treatment": "utility-balanced",
+    "baseline": "first-fit",
+    "metric": "taskAttributedCostUsd",
+    "utilityMinusBaseline": {
+      "mean": 0.0014643656123408551,
+      "lower95": 0.001261863535888108,
+      "upper95": 0.0016668676887936023,
+      "effectSizeCohensDz": 2.6999313766456945,
+      "tStatistic": 14.788133187048238,
+      "pValueApprox": 1e-16,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.8,
+    "queuePolicy": "fifo",
+    "treatment": "utility-balanced",
+    "baseline": "first-fit",
+    "metric": "sloViolationRate",
+    "utilityMinusBaseline": {
+      "mean": -0.00008510660506772956,
+      "lower95": -0.0092444518757354,
+      "upper95": 0.00907423866559994,
+      "effectSizeCohensDz": -0.0034692174419319096,
+      "tStatistic": -0.019001686498364753,
+      "pValueApprox": 0.9848396821727536,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.8,
+    "queuePolicy": "fifo",
+    "treatment": "utility-balanced",
+    "baseline": "random",
+    "metric": "responseTimeMs.p95",
+    "utilityMinusBaseline": {
+      "mean": -89.06666666666666,
+      "lower95": -122.25590462681691,
+      "upper95": -55.87742870651641,
+      "effectSizeCohensDz": -1.0019605053955332,
+      "tStatistic": -5.487963705344103,
+      "pValueApprox": 4.075866710806508e-8,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.8,
+    "queuePolicy": "fifo",
+    "treatment": "utility-balanced",
+    "baseline": "random",
+    "metric": "taskAttributedCostUsd",
+    "utilityMinusBaseline": {
+      "mean": 0.0013639719956235615,
+      "lower95": 0.0011615667701815676,
+      "upper95": 0.0015663772210655555,
+      "effectSizeCohensDz": 2.516033494395358,
+      "tStatistic": 13.780883003188857,
+      "pValueApprox": 1e-16,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.8,
+    "queuePolicy": "fifo",
+    "treatment": "utility-balanced",
+    "baseline": "random",
+    "metric": "sloViolationRate",
+    "utilityMinusBaseline": {
+      "mean": -0.007289529783454952,
+      "lower95": -0.016630646441047482,
+      "upper95": 0.0020515868741375768,
+      "effectSizeCohensDz": -0.2913623316006052,
+      "tStatistic": -1.5958572142495175,
+      "pValueApprox": 0.11052067766480822,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.8,
+    "queuePolicy": "fifo",
+    "treatment": "utility-balanced",
+    "baseline": "round-robin",
+    "metric": "responseTimeMs.p95",
+    "utilityMinusBaseline": {
+      "mean": -98.46666666666667,
+      "lower95": -135.94966512124063,
+      "upper95": -60.9836682120927,
+      "effectSizeCohensDz": -0.9808161227844837,
+      "tStatistic": -5.372151152138185,
+      "pValueApprox": 7.797544498977516e-8,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.8,
+    "queuePolicy": "fifo",
+    "treatment": "utility-balanced",
+    "baseline": "round-robin",
+    "metric": "taskAttributedCostUsd",
+    "utilityMinusBaseline": {
+      "mean": 0.001472162861689829,
+      "lower95": 0.0012383778302183439,
+      "upper95": 0.0017059478931613142,
+      "effectSizeCohensDz": 2.3511040053961954,
+      "tStatistic": 12.87752698796244,
+      "pValueApprox": 1e-16,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.8,
+    "queuePolicy": "fifo",
+    "treatment": "utility-balanced",
+    "baseline": "round-robin",
+    "metric": "sloViolationRate",
+    "utilityMinusBaseline": {
+      "mean": -0.015239949719326367,
+      "lower95": -0.02680960598225665,
+      "upper95": -0.003670293456396082,
+      "effectSizeCohensDz": -0.49180819711345847,
+      "tStatistic": -2.6937444352498834,
+      "pValueApprox": 0.007065528784415687,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.8,
+    "queuePolicy": "fifo",
+    "treatment": "utility-balanced",
+    "baseline": "least-loaded",
+    "metric": "responseTimeMs.p95",
+    "utilityMinusBaseline": {
+      "mean": -134.3,
+      "lower95": -177.70062607416293,
+      "upper95": -90.8993739258371,
+      "effectSizeCohensDz": -1.155347697558696,
+      "tStatistic": -6.328099957145541,
+      "pValueApprox": 2.49300358134974e-10,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.8,
+    "queuePolicy": "fifo",
+    "treatment": "utility-balanced",
+    "baseline": "least-loaded",
+    "metric": "taskAttributedCostUsd",
+    "utilityMinusBaseline": {
+      "mean": 0.0014852453918909477,
+      "lower95": 0.0012651662601950676,
+      "upper95": 0.0017053245235868278,
+      "effectSizeCohensDz": 2.5197185583881305,
+      "tStatistic": 13.80106692993577,
+      "pValueApprox": 1e-16,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.8,
+    "queuePolicy": "fifo",
+    "treatment": "utility-balanced",
+    "baseline": "least-loaded",
+    "metric": "sloViolationRate",
+    "utilityMinusBaseline": {
+      "mean": -0.029879139108029494,
+      "lower95": -0.03885855641129501,
+      "upper95": -0.02089972180476398,
+      "effectSizeCohensDz": -1.2423747324304928,
+      "tStatistic": -6.80476665826626,
+      "pValueApprox": 1.0180745135812685e-11,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.8,
+    "queuePolicy": "fifo",
+    "treatment": "utility-balanced",
+    "baseline": "best-fit",
+    "metric": "responseTimeMs.p95",
+    "utilityMinusBaseline": {
+      "mean": -3.5,
+      "lower95": -45.386480601377095,
+      "upper95": 38.386480601377095,
+      "effectSizeCohensDz": -0.031198007480042284,
+      "tStatistic": -0.17087852446034063,
+      "pValueApprox": 0.8643192855158737,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.8,
+    "queuePolicy": "fifo",
+    "treatment": "utility-balanced",
+    "baseline": "best-fit",
+    "metric": "taskAttributedCostUsd",
+    "utilityMinusBaseline": {
+      "mean": 0.0007163980761718723,
+      "lower95": 0.0005826880033889599,
+      "upper95": 0.0008501081489547847,
+      "effectSizeCohensDz": 2.0004282116659753,
+      "tStatistic": 10.956796561991737,
+      "pValueApprox": 1e-16,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.8,
+    "queuePolicy": "fifo",
+    "treatment": "utility-balanced",
+    "baseline": "best-fit",
+    "metric": "sloViolationRate",
+    "utilityMinusBaseline": {
+      "mean": 0.012122807551335043,
+      "lower95": 0.003180255080776911,
+      "upper95": 0.021065360021893173,
+      "effectSizeCohensDz": 0.5061443563998479,
+      "tStatistic": 2.77226681354131,
+      "pValueApprox": 0.005566854394305931,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.8,
+    "queuePolicy": "fifo",
+    "treatment": "utility-balanced",
+    "baseline": "power-of-two",
+    "metric": "responseTimeMs.p95",
+    "utilityMinusBaseline": {
+      "mean": -117.73333333333333,
+      "lower95": -165.15549768359085,
+      "upper95": -70.31116898307582,
+      "effectSizeCohensDz": -0.9269381437306005,
+      "tStatistic": -5.077049307332158,
+      "pValueApprox": 3.839943563122006e-7,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.8,
+    "queuePolicy": "fifo",
+    "treatment": "utility-balanced",
+    "baseline": "power-of-two",
+    "metric": "taskAttributedCostUsd",
+    "utilityMinusBaseline": {
+      "mean": 0.0013965094218388395,
+      "lower95": 0.0012116908833069476,
+      "upper95": 0.0015813279603707313,
+      "effectSizeCohensDz": 2.8211814747041277,
+      "tStatistic": 15.45224732511141,
+      "pValueApprox": 1e-16,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.8,
+    "queuePolicy": "fifo",
+    "treatment": "utility-balanced",
+    "baseline": "power-of-two",
+    "metric": "sloViolationRate",
+    "utilityMinusBaseline": {
+      "mean": -0.0248220788861848,
+      "lower95": -0.03507474994947603,
+      "upper95": -0.01456940782289357,
+      "effectSizeCohensDz": -0.90392794399613,
+      "tStatistic": -4.95101725285947,
+      "pValueApprox": 7.393784666742675e-7,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.8,
+    "queuePolicy": "fifo",
+    "treatment": "utility-balanced",
+    "baseline": "kubernetes-filter-score",
+    "metric": "responseTimeMs.p95",
+    "utilityMinusBaseline": {
+      "mean": -138.66666666666666,
+      "lower95": -164.48114433333782,
+      "upper95": -112.85218899999549,
+      "effectSizeCohensDz": -2.005586598589595,
+      "tStatistic": -10.9850502107758,
+      "pValueApprox": 1e-16,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.8,
+    "queuePolicy": "fifo",
+    "treatment": "utility-balanced",
+    "baseline": "kubernetes-filter-score",
+    "metric": "taskAttributedCostUsd",
+    "utilityMinusBaseline": {
+      "mean": 0.0013378252396195173,
+      "lower95": 0.0011148932395038161,
+      "upper95": 0.0015607572397352185,
+      "effectSizeCohensDz": 2.2405758863379672,
+      "tStatistic": 12.272139547494358,
+      "pValueApprox": 1e-16,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.8,
+    "queuePolicy": "fifo",
+    "treatment": "utility-balanced",
+    "baseline": "kubernetes-filter-score",
+    "metric": "sloViolationRate",
+    "utilityMinusBaseline": {
+      "mean": -0.03868687791873075,
+      "lower95": -0.04835856957299155,
+      "upper95": -0.029015186264469958,
+      "effectSizeCohensDz": -1.493461136800678,
+      "tStatistic": -8.1800235338304,
+      "pValueApprox": 4.440892098500626e-16,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.8,
+    "queuePolicy": "fifo",
+    "treatment": "utility-balanced",
+    "baseline": "utility-latency-first",
+    "metric": "responseTimeMs.p95",
+    "utilityMinusBaseline": {
+      "mean": 0.6,
+      "lower95": -36.260450548415484,
+      "upper95": 37.46045054841549,
+      "effectSizeCohensDz": 0.006077476609391112,
+      "tStatistic": 0.033287710316735254,
+      "pValueApprox": 0.9734450410874091,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.8,
+    "queuePolicy": "fifo",
+    "treatment": "utility-balanced",
+    "baseline": "utility-latency-first",
+    "metric": "taskAttributedCostUsd",
+    "utilityMinusBaseline": {
+      "mean": -0.00027825465693721136,
+      "lower95": -0.0003559395247538933,
+      "upper95": -0.00020056978912052944,
+      "effectSizeCohensDz": -1.3373303333724587,
+      "tStatistic": -7.324859904239994,
+      "pValueApprox": 2.4091839634365897e-13,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.8,
+    "queuePolicy": "fifo",
+    "treatment": "utility-balanced",
+    "baseline": "utility-latency-first",
+    "metric": "sloViolationRate",
+    "utilityMinusBaseline": {
+      "mean": 0.001621683896706546,
+      "lower95": -0.010641591054329812,
+      "upper95": 0.013884958847742905,
+      "effectSizeCohensDz": 0.04937333048749778,
+      "tStatistic": 0.27042886847160075,
+      "pValueApprox": 0.7868304584006891,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.8,
+    "queuePolicy": "fifo",
+    "treatment": "utility-balanced",
+    "baseline": "utility-cost-first",
+    "metric": "responseTimeMs.p95",
+    "utilityMinusBaseline": {
+      "mean": -114.76666666666667,
+      "lower95": -149.7980150224676,
+      "upper95": -79.73531831086572,
+      "effectSizeCohensDz": -1.2231834585090762,
+      "tStatistic": -6.699651721926054,
+      "pValueApprox": 2.1007195982747362e-11,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.8,
+    "queuePolicy": "fifo",
+    "treatment": "utility-balanced",
+    "baseline": "utility-cost-first",
+    "metric": "taskAttributedCostUsd",
+    "utilityMinusBaseline": {
+      "mean": 0.0035707839691840482,
+      "lower95": 0.0030614995167440504,
+      "upper95": 0.004080068421624046,
+      "effectSizeCohensDz": 2.6177962619207644,
+      "tStatistic": 14.338260636067048,
+      "pValueApprox": 1e-16,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.8,
+    "queuePolicy": "fifo",
+    "treatment": "utility-balanced",
+    "baseline": "utility-cost-first",
+    "metric": "sloViolationRate",
+    "utilityMinusBaseline": {
+      "mean": -0.011556803669558325,
+      "lower95": -0.021334575348159763,
+      "upper95": -0.0017790319909568864,
+      "effectSizeCohensDz": -0.44129654633178106,
+      "tStatistic": -2.417080729750402,
+      "pValueApprox": 0.015645540779263722,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.8,
+    "queuePolicy": "backfill",
+    "treatment": "utility-balanced",
+    "baseline": "first-fit",
+    "metric": "responseTimeMs.p95",
+    "utilityMinusBaseline": {
+      "mean": -98.1,
+      "lower95": -114.20304761679759,
+      "upper95": -81.9969523832024,
+      "effectSizeCohensDz": -2.2745401911374787,
+      "tStatistic": -12.458169706381094,
+      "pValueApprox": 1e-16,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.8,
+    "queuePolicy": "backfill",
+    "treatment": "utility-balanced",
+    "baseline": "first-fit",
+    "metric": "taskAttributedCostUsd",
+    "utilityMinusBaseline": {
+      "mean": 0.0016503232362196226,
+      "lower95": 0.00140788181102928,
+      "upper95": 0.0018927646614099653,
+      "effectSizeCohensDz": 2.5415278387592695,
+      "tStatistic": 13.920521278158047,
+      "pValueApprox": 1e-16,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.8,
+    "queuePolicy": "backfill",
+    "treatment": "utility-balanced",
+    "baseline": "first-fit",
+    "metric": "sloViolationRate",
+    "utilityMinusBaseline": {
+      "mean": 0.00027713906260082045,
+      "lower95": -0.0030536337806867644,
+      "upper95": 0.003607911905888405,
+      "effectSizeCohensDz": 0.031066005412432426,
+      "tStatistic": 0.17015551935966822,
+      "pValueApprox": 0.8648878329108718,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.8,
+    "queuePolicy": "backfill",
+    "treatment": "utility-balanced",
+    "baseline": "random",
+    "metric": "responseTimeMs.p95",
+    "utilityMinusBaseline": {
+      "mean": -114.9,
+      "lower95": -137.21679367696254,
+      "upper95": -92.58320632303747,
+      "effectSizeCohensDz": -1.9222988908590741,
+      "tStatistic": -10.528864647906763,
+      "pValueApprox": 1e-16,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.8,
+    "queuePolicy": "backfill",
+    "treatment": "utility-balanced",
+    "baseline": "random",
+    "metric": "taskAttributedCostUsd",
+    "utilityMinusBaseline": {
+      "mean": 0.001509729313151046,
+      "lower95": 0.0013166371595554696,
+      "upper95": 0.0017028214667466222,
+      "effectSizeCohensDz": 2.9192221531095246,
+      "tStatistic": 15.989238236268864,
+      "pValueApprox": 1e-16,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.8,
+    "queuePolicy": "backfill",
+    "treatment": "utility-balanced",
+    "baseline": "random",
+    "metric": "sloViolationRate",
+    "utilityMinusBaseline": {
+      "mean": -0.001713993927498137,
+      "lower95": -0.005214641695043366,
+      "upper95": 0.0017866538400470918,
+      "effectSizeCohensDz": -0.18280730631460151,
+      "tStatistic": -1.0012768534526384,
+      "pValueApprox": 0.31669300083930585,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.8,
+    "queuePolicy": "backfill",
+    "treatment": "utility-balanced",
+    "baseline": "round-robin",
+    "metric": "responseTimeMs.p95",
+    "utilityMinusBaseline": {
+      "mean": -111.93333333333334,
+      "lower95": -137.14539257837475,
+      "upper95": -86.7212740882919,
+      "effectSizeCohensDz": -1.6576155152635925,
+      "tStatistic": -9.079134093804187,
+      "pValueApprox": 1e-16,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.8,
+    "queuePolicy": "backfill",
+    "treatment": "utility-balanced",
+    "baseline": "round-robin",
+    "metric": "taskAttributedCostUsd",
+    "utilityMinusBaseline": {
+      "mean": 0.0015020739449508398,
+      "lower95": 0.0013067840309709995,
+      "upper95": 0.0016973638589306802,
+      "effectSizeCohensDz": 2.871733826075354,
+      "tStatistic": 15.72913395692089,
+      "pValueApprox": 1e-16,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.8,
+    "queuePolicy": "backfill",
+    "treatment": "utility-balanced",
+    "baseline": "round-robin",
+    "metric": "sloViolationRate",
+    "utilityMinusBaseline": {
+      "mean": -0.001604503970539284,
+      "lower95": -0.004367843637220953,
+      "upper95": 0.001158835696142385,
+      "effectSizeCohensDz": -0.21678998230937435,
+      "tStatistic": -1.1874076355199024,
+      "pValueApprox": 0.23506699598961323,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.8,
+    "queuePolicy": "backfill",
+    "treatment": "utility-balanced",
+    "baseline": "least-loaded",
+    "metric": "responseTimeMs.p95",
+    "utilityMinusBaseline": {
+      "mean": -127.2,
+      "lower95": -150.41522549767816,
+      "upper95": -103.98477450232184,
+      "effectSizeCohensDz": -2.045723291419581,
+      "tStatistic": -11.204887931242194,
+      "pValueApprox": 1e-16,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.8,
+    "queuePolicy": "backfill",
+    "treatment": "utility-balanced",
+    "baseline": "least-loaded",
+    "metric": "taskAttributedCostUsd",
+    "utilityMinusBaseline": {
+      "mean": 0.00160788842375583,
+      "lower95": 0.0014277020342506185,
+      "upper95": 0.0017880748132610414,
+      "effectSizeCohensDz": 3.3317055345011894,
+      "tStatistic": 18.24850276211108,
+      "pValueApprox": 1e-16,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.8,
+    "queuePolicy": "backfill",
+    "treatment": "utility-balanced",
+    "baseline": "least-loaded",
+    "metric": "sloViolationRate",
+    "utilityMinusBaseline": {
+      "mean": -0.005068513840399056,
+      "lower95": -0.008083430253663414,
+      "upper95": -0.0020535974271346986,
+      "effectSizeCohensDz": -0.627679645689205,
+      "tStatistic": -3.4379430083082787,
+      "pValueApprox": 0.0005862487178152076,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.8,
+    "queuePolicy": "backfill",
+    "treatment": "utility-balanced",
+    "baseline": "best-fit",
+    "metric": "responseTimeMs.p95",
+    "utilityMinusBaseline": {
+      "mean": -49.03333333333333,
+      "lower95": -67.24918042947675,
+      "upper95": -30.81748623718991,
+      "effectSizeCohensDz": -1.0050200613039522,
+      "tStatistic": -5.504721583213994,
+      "pValueApprox": 3.706676166004286e-8,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.8,
+    "queuePolicy": "backfill",
+    "treatment": "utility-balanced",
+    "baseline": "best-fit",
+    "metric": "taskAttributedCostUsd",
+    "utilityMinusBaseline": {
+      "mean": 0.0008666442617911182,
+      "lower95": 0.0006974420554601056,
+      "upper95": 0.0010358464681221307,
+      "effectSizeCohensDz": 1.9123506554636238,
+      "tStatistic": 10.474375918572168,
+      "pValueApprox": 1e-16,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.8,
+    "queuePolicy": "backfill",
+    "treatment": "utility-balanced",
+    "baseline": "best-fit",
+    "metric": "sloViolationRate",
+    "utilityMinusBaseline": {
+      "mean": 0.002544554258563589,
+      "lower95": -0.00021807823946916587,
+      "upper95": 0.005307186756596344,
+      "effectSizeCohensDz": 0.34389137582013735,
+      "tStatistic": 1.8835706386817588,
+      "pValueApprox": 0.05962294777218102,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.8,
+    "queuePolicy": "backfill",
+    "treatment": "utility-balanced",
+    "baseline": "power-of-two",
+    "metric": "responseTimeMs.p95",
+    "utilityMinusBaseline": {
+      "mean": -118.06666666666666,
+      "lower95": -138.7347962787732,
+      "upper95": -97.39853705456012,
+      "effectSizeCohensDz": -2.1328426209099915,
+      "tStatistic": -11.682060150808422,
+      "pValueApprox": 1e-16,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.8,
+    "queuePolicy": "backfill",
+    "treatment": "utility-balanced",
+    "baseline": "power-of-two",
+    "metric": "taskAttributedCostUsd",
+    "utilityMinusBaseline": {
+      "mean": 0.0015236319981553987,
+      "lower95": 0.001338783945937936,
+      "upper95": 0.0017084800503728615,
+      "effectSizeCohensDz": 3.0774987918324124,
+      "tStatistic": 16.85615508981508,
+      "pValueApprox": 1e-16,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.8,
+    "queuePolicy": "backfill",
+    "treatment": "utility-balanced",
+    "baseline": "power-of-two",
+    "metric": "sloViolationRate",
+    "utilityMinusBaseline": {
+      "mean": -0.0033156108051650415,
+      "lower95": -0.005887066391090895,
+      "upper95": -0.0007441552192391883,
+      "effectSizeCohensDz": -0.48141232375225873,
+      "tStatistic": -2.6368038918009216,
+      "pValueApprox": 0.008369200177283265,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.8,
+    "queuePolicy": "backfill",
+    "treatment": "utility-balanced",
+    "baseline": "kubernetes-filter-score",
+    "metric": "responseTimeMs.p95",
+    "utilityMinusBaseline": {
+      "mean": -93.8,
+      "lower95": -117.76890335797422,
+      "upper95": -69.83109664202577,
+      "effectSizeCohensDz": -1.461124957534397,
+      "tStatistic": -8.002910985753672,
+      "pValueApprox": 1.3322676295501878e-15,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.8,
+    "queuePolicy": "backfill",
+    "treatment": "utility-balanced",
+    "baseline": "kubernetes-filter-score",
+    "metric": "taskAttributedCostUsd",
+    "utilityMinusBaseline": {
+      "mean": 0.0014848188661024566,
+      "lower95": 0.001291378373932838,
+      "upper95": 0.0016782593582720753,
+      "effectSizeCohensDz": 2.8658850934780915,
+      "tStatistic": 15.697099129157523,
+      "pValueApprox": 1e-16,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.8,
+    "queuePolicy": "backfill",
+    "treatment": "utility-balanced",
+    "baseline": "kubernetes-filter-score",
+    "metric": "sloViolationRate",
+    "utilityMinusBaseline": {
+      "mean": -0.007029508101527512,
+      "lower95": -0.010703486499536286,
+      "upper95": -0.00335552970351874,
+      "effectSizeCohensDz": -0.714366404731086,
+      "tStatistic": -3.9127459419508104,
+      "pValueApprox": 0.00009128966875349143,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.8,
+    "queuePolicy": "backfill",
+    "treatment": "utility-balanced",
+    "baseline": "utility-latency-first",
+    "metric": "responseTimeMs.p95",
+    "utilityMinusBaseline": {
+      "mean": -2.966666666666667,
+      "lower95": -16.480709444891318,
+      "upper95": 10.547376111557984,
+      "effectSizeCohensDz": -0.0819626794592566,
+      "tStatistic": -0.4489280841340017,
+      "pValueApprox": 0.6534835879477521,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.8,
+    "queuePolicy": "backfill",
+    "treatment": "utility-balanced",
+    "baseline": "utility-latency-first",
+    "metric": "taskAttributedCostUsd",
+    "utilityMinusBaseline": {
+      "mean": -0.0002230049920427866,
+      "lower95": -0.0003265303796488613,
+      "upper95": -0.00011947960443671193,
+      "effectSizeCohensDz": -0.8042672875973398,
+      "tStatistic": -4.405153356805579,
+      "pValueApprox": 0.000010579574354796506,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.8,
+    "queuePolicy": "backfill",
+    "treatment": "utility-balanced",
+    "baseline": "utility-latency-first",
+    "metric": "sloViolationRate",
+    "utilityMinusBaseline": {
+      "mean": 0.0008238099976833035,
+      "lower95": -0.002132410087214454,
+      "upper95": 0.003780030082581061,
+      "effectSizeCohensDz": 0.10404542292821041,
+      "tStatistic": 0.5698802514294605,
+      "pValueApprox": 0.5687588480725321,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.8,
+    "queuePolicy": "backfill",
+    "treatment": "utility-balanced",
+    "baseline": "utility-cost-first",
+    "metric": "responseTimeMs.p95",
+    "utilityMinusBaseline": {
+      "mean": -153.63333333333333,
+      "lower95": -178.05856913789083,
+      "upper95": -129.20809752877582,
+      "effectSizeCohensDz": -2.34843948257751,
+      "tStatistic": -12.862932795434627,
+      "pValueApprox": 1e-16,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.8,
+    "queuePolicy": "backfill",
+    "treatment": "utility-balanced",
+    "baseline": "utility-cost-first",
+    "metric": "taskAttributedCostUsd",
+    "utilityMinusBaseline": {
+      "mean": 0.003916693844581918,
+      "lower95": 0.0034139978119458216,
+      "upper95": 0.0044193898772180145,
+      "effectSizeCohensDz": 2.9090209754665457,
+      "tStatistic": 15.933364085187097,
+      "pValueApprox": 1e-16,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.8,
+    "queuePolicy": "backfill",
+    "treatment": "utility-balanced",
+    "baseline": "utility-cost-first",
+    "metric": "sloViolationRate",
+    "utilityMinusBaseline": {
+      "mean": 0.000059642671684577433,
+      "lower95": -0.0036884965160187103,
+      "upper95": 0.003807781859387865,
+      "effectSizeCohensDz": 0.0059411985208042565,
+      "tStatistic": 0.03254128448460817,
+      "pValueApprox": 0.9740402816240232,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.95,
+    "queuePolicy": "fifo",
+    "treatment": "utility-balanced",
+    "baseline": "first-fit",
+    "metric": "responseTimeMs.p95",
+    "utilityMinusBaseline": {
+      "mean": 203.23333333333332,
+      "lower95": 41.88523655816121,
+      "upper95": 364.5814301085054,
+      "effectSizeCohensDz": 0.4702878711860099,
+      "tStatistic": 2.5758727556966146,
+      "pValueApprox": 0.009998802710880161,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.95,
+    "queuePolicy": "fifo",
+    "treatment": "utility-balanced",
+    "baseline": "first-fit",
+    "metric": "taskAttributedCostUsd",
+    "utilityMinusBaseline": {
+      "mean": 0.0005767536821831575,
+      "lower95": 0.0004772952634584725,
+      "upper95": 0.0006762121009078424,
+      "effectSizeCohensDz": 2.1651177013767757,
+      "tStatistic": 11.85883804697794,
+      "pValueApprox": 1e-16,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.95,
+    "queuePolicy": "fifo",
+    "treatment": "utility-balanced",
+    "baseline": "first-fit",
+    "metric": "sloViolationRate",
+    "utilityMinusBaseline": {
+      "mean": 0.0045908658187675385,
+      "lower95": -0.001993545804960027,
+      "upper95": 0.011175277442495104,
+      "effectSizeCohensDz": 0.2603216639150282,
+      "tStatistic": 1.4258404753353955,
+      "pValueApprox": 0.15391449262136825,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.95,
+    "queuePolicy": "fifo",
+    "treatment": "utility-balanced",
+    "baseline": "random",
+    "metric": "responseTimeMs.p95",
+    "utilityMinusBaseline": {
+      "mean": 276.7,
+      "lower95": 112.72418837314211,
+      "upper95": 440.67581162685786,
+      "effectSizeCohensDz": 0.630031197230089,
+      "tStatistic": 3.450822986549061,
+      "pValueApprox": 0.0005589757861437228,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.95,
+    "queuePolicy": "fifo",
+    "treatment": "utility-balanced",
+    "baseline": "random",
+    "metric": "taskAttributedCostUsd",
+    "utilityMinusBaseline": {
+      "mean": 0.0005606029132305915,
+      "lower95": 0.00045068750264619313,
+      "upper95": 0.00067051832381499,
+      "effectSizeCohensDz": 1.9042740479020073,
+      "tStatistic": 10.430138517076028,
+      "pValueApprox": 1e-16,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.95,
+    "queuePolicy": "fifo",
+    "treatment": "utility-balanced",
+    "baseline": "random",
+    "metric": "sloViolationRate",
+    "utilityMinusBaseline": {
+      "mean": 0.003767166467913008,
+      "lower95": -0.002372835953347313,
+      "upper95": 0.00990716888917333,
+      "effectSizeCohensDz": 0.2290756641208724,
+      "tStatistic": 1.2546990861447866,
+      "pValueApprox": 0.20958815494694072,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.95,
+    "queuePolicy": "fifo",
+    "treatment": "utility-balanced",
+    "baseline": "round-robin",
+    "metric": "responseTimeMs.p95",
+    "utilityMinusBaseline": {
+      "mean": 163.5,
+      "lower95": -52.22229947608568,
+      "upper95": 379.2222994760857,
+      "effectSizeCohensDz": 0.2829797776521096,
+      "tStatistic": 1.5499440753785672,
+      "pValueApprox": 0.12115496933478553,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.95,
+    "queuePolicy": "fifo",
+    "treatment": "utility-balanced",
+    "baseline": "round-robin",
+    "metric": "taskAttributedCostUsd",
+    "utilityMinusBaseline": {
+      "mean": 0.0006350412033420003,
+      "lower95": 0.0005499559846513648,
+      "upper95": 0.0007201264220326358,
+      "effectSizeCohensDz": 2.7866374544570456,
+      "tStatistic": 15.263041933948989,
+      "pValueApprox": 1e-16,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.95,
+    "queuePolicy": "fifo",
+    "treatment": "utility-balanced",
+    "baseline": "round-robin",
+    "metric": "sloViolationRate",
+    "utilityMinusBaseline": {
+      "mean": 0.0016103588980016256,
+      "lower95": -0.002198282920498525,
+      "upper95": 0.0054190007165017765,
+      "effectSizeCohensDz": 0.15786477344783778,
+      "tStatistic": 0.8646609745282335,
+      "pValueApprox": 0.38722481151906285,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.95,
+    "queuePolicy": "fifo",
+    "treatment": "utility-balanced",
+    "baseline": "least-loaded",
+    "metric": "responseTimeMs.p95",
+    "utilityMinusBaseline": {
+      "mean": -282.5,
+      "lower95": -472.35031097797525,
+      "upper95": -92.64968902202477,
+      "effectSizeCohensDz": -0.5555713276996989,
+      "tStatistic": -3.042989484842198,
+      "pValueApprox": 0.0023425434315875737,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.95,
+    "queuePolicy": "fifo",
+    "treatment": "utility-balanced",
+    "baseline": "least-loaded",
+    "metric": "taskAttributedCostUsd",
+    "utilityMinusBaseline": {
+      "mean": 0.0009367580407262851,
+      "lower95": 0.0008461078662174281,
+      "upper95": 0.001027408215235142,
+      "effectSizeCohensDz": 3.8582598187206534,
+      "tStatistic": 21.132559354290947,
+      "pValueApprox": 1e-16,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.95,
+    "queuePolicy": "fifo",
+    "treatment": "utility-balanced",
+    "baseline": "least-loaded",
+    "metric": "sloViolationRate",
+    "utilityMinusBaseline": {
+      "mean": -0.004066288698604625,
+      "lower95": -0.006945323066939027,
+      "upper95": -0.0011872543302702235,
+      "effectSizeCohensDz": -0.5273319014241872,
+      "tStatistic": -2.8883157770211794,
+      "pValueApprox": 0.0038732410756194824,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.95,
+    "queuePolicy": "fifo",
+    "treatment": "utility-balanced",
+    "baseline": "best-fit",
+    "metric": "responseTimeMs.p95",
+    "utilityMinusBaseline": {
+      "mean": 386,
+      "lower95": 240.41499731641548,
+      "upper95": 531.5850026835845,
+      "effectSizeCohensDz": 0.9899274129619383,
+      "tStatistic": 5.422055743719856,
+      "pValueApprox": 5.9053803624919965e-8,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.95,
+    "queuePolicy": "fifo",
+    "treatment": "utility-balanced",
+    "baseline": "best-fit",
+    "metric": "taskAttributedCostUsd",
+    "utilityMinusBaseline": {
+      "mean": 0.00004938898546005497,
+      "lower95": -0.000037185693534935594,
+      "upper95": 0.00013596366445504552,
+      "effectSizeCohensDz": 0.21299622192854262,
+      "tStatistic": 1.166628354136393,
+      "pValueApprox": 0.24336060732148623,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.95,
+    "queuePolicy": "fifo",
+    "treatment": "utility-balanced",
+    "baseline": "best-fit",
+    "metric": "sloViolationRate",
+    "utilityMinusBaseline": {
+      "mean": 0.007917743855700432,
+      "lower95": 0.0005430121095023575,
+      "upper95": 0.015292475601898507,
+      "effectSizeCohensDz": 0.4008555540272751,
+      "tStatistic": 2.1955762924196938,
+      "pValueApprox": 0.028122187010396704,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.95,
+    "queuePolicy": "fifo",
+    "treatment": "utility-balanced",
+    "baseline": "power-of-two",
+    "metric": "responseTimeMs.p95",
+    "utilityMinusBaseline": {
+      "mean": -53.333333333333336,
+      "lower95": -243.23631644762992,
+      "upper95": 136.56964978096323,
+      "effectSizeCohensDz": -0.10485753062881156,
+      "tStatistic": -0.5743283484968896,
+      "pValueApprox": 0.565745553352615,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.95,
+    "queuePolicy": "fifo",
+    "treatment": "utility-balanced",
+    "baseline": "power-of-two",
+    "metric": "taskAttributedCostUsd",
+    "utilityMinusBaseline": {
+      "mean": 0.0007713370433666065,
+      "lower95": 0.0006751357293178221,
+      "upper95": 0.000867538357415391,
+      "effectSizeCohensDz": 2.993614470998603,
+      "tStatistic": 16.396701742398296,
+      "pValueApprox": 1e-16,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.95,
+    "queuePolicy": "fifo",
+    "treatment": "utility-balanced",
+    "baseline": "power-of-two",
+    "metric": "sloViolationRate",
+    "utilityMinusBaseline": {
+      "mean": -0.002742590748595971,
+      "lower95": -0.008543413487518489,
+      "upper95": 0.0030582319903265476,
+      "effectSizeCohensDz": -0.17652413707140707,
+      "tStatistic": -0.9668625181814359,
+      "pValueApprox": 0.3336127599313998,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.95,
+    "queuePolicy": "fifo",
+    "treatment": "utility-balanced",
+    "baseline": "kubernetes-filter-score",
+    "metric": "responseTimeMs.p95",
+    "utilityMinusBaseline": {
+      "mean": -678.3333333333334,
+      "lower95": -889.9069360117074,
+      "upper95": -466.7597306549593,
+      "effectSizeCohensDz": -1.1970557098460166,
+      "tStatistic": -6.556544148730223,
+      "pValueApprox": 5.5349502758872404e-11,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.95,
+    "queuePolicy": "fifo",
+    "treatment": "utility-balanced",
+    "baseline": "kubernetes-filter-score",
+    "metric": "taskAttributedCostUsd",
+    "utilityMinusBaseline": {
+      "mean": 0.00017835888726125867,
+      "lower95": 0.00010116658356188534,
+      "upper95": 0.000255551190960632,
+      "effectSizeCohensDz": 0.8626873645843758,
+      "tStatistic": 4.72513329657546,
+      "pValueApprox": 0.000002302385411434571,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.95,
+    "queuePolicy": "fifo",
+    "treatment": "utility-balanced",
+    "baseline": "kubernetes-filter-score",
+    "metric": "sloViolationRate",
+    "utilityMinusBaseline": {
+      "mean": -0.008398276891699323,
+      "lower95": -0.013676819199958307,
+      "upper95": -0.0031197345834403393,
+      "effectSizeCohensDz": -0.5940306687319733,
+      "tStatistic": -3.253639971143805,
+      "pValueApprox": 0.0011394883222872743,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.95,
+    "queuePolicy": "fifo",
+    "treatment": "utility-balanced",
+    "baseline": "utility-latency-first",
+    "metric": "responseTimeMs.p95",
+    "utilityMinusBaseline": {
+      "mean": -128.76666666666668,
+      "lower95": -340.7256416037075,
+      "upper95": 83.19230827037416,
+      "effectSizeCohensDz": -0.22682155729816575,
+      "tStatistic": -1.2423528346065593,
+      "pValueApprox": 0.21410654605574253,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.95,
+    "queuePolicy": "fifo",
+    "treatment": "utility-balanced",
+    "baseline": "utility-latency-first",
+    "metric": "taskAttributedCostUsd",
+    "utilityMinusBaseline": {
+      "mean": -0.0003792907009548703,
+      "lower95": -0.00047128516855467727,
+      "upper95": -0.0002872962333550633,
+      "effectSizeCohensDz": -1.5393705363979615,
+      "tStatistic": -8.43147967143991,
+      "pValueApprox": 1e-16,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.95,
+    "queuePolicy": "fifo",
+    "treatment": "utility-balanced",
+    "baseline": "utility-latency-first",
+    "metric": "sloViolationRate",
+    "utilityMinusBaseline": {
+      "mean": 0.0023967756377771413,
+      "lower95": -0.0022323335356352284,
+      "upper95": 0.007025884811189511,
+      "effectSizeCohensDz": 0.19331370445182156,
+      "tStatistic": 1.0588227660314953,
+      "pValueApprox": 0.28968056623816074,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.95,
+    "queuePolicy": "fifo",
+    "treatment": "utility-balanced",
+    "baseline": "utility-cost-first",
+    "metric": "responseTimeMs.p95",
+    "utilityMinusBaseline": {
+      "mean": 264.5,
+      "lower95": 103.3406264410749,
+      "upper95": 425.6593735589251,
+      "effectSizeCohensDz": 0.6127774722178233,
+      "tStatistic": 3.356320442646971,
+      "pValueApprox": 0.0007899792197272326,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.95,
+    "queuePolicy": "fifo",
+    "treatment": "utility-balanced",
+    "baseline": "utility-cost-first",
+    "metric": "taskAttributedCostUsd",
+    "utilityMinusBaseline": {
+      "mean": 0.0012921266219979631,
+      "lower95": 0.0011798430623851924,
+      "upper95": 0.0014044101816107339,
+      "effectSizeCohensDz": 4.296566987618064,
+      "tStatistic": 23.533266589504333,
+      "pValueApprox": 1e-16,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.95,
+    "queuePolicy": "fifo",
+    "treatment": "utility-balanced",
+    "baseline": "utility-cost-first",
+    "metric": "sloViolationRate",
+    "utilityMinusBaseline": {
+      "mean": 0.0039171240647876875,
+      "lower95": -0.002848161770797968,
+      "upper95": 0.010682409900373342,
+      "effectSizeCohensDz": 0.21617917817405582,
+      "tStatistic": 1.1840621234885884,
+      "pValueApprox": 0.23638859748568342,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.95,
+    "queuePolicy": "backfill",
+    "treatment": "utility-balanced",
+    "baseline": "first-fit",
+    "metric": "responseTimeMs.p95",
+    "utilityMinusBaseline": {
+      "mean": -13.3,
+      "lower95": -74.52357727992664,
+      "upper95": 47.92357727992663,
+      "effectSizeCohensDz": -0.08110836076647994,
+      "tStatistic": -0.4442487879406807,
+      "pValueApprox": 0.6568627793481907,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.95,
+    "queuePolicy": "backfill",
+    "treatment": "utility-balanced",
+    "baseline": "first-fit",
+    "metric": "taskAttributedCostUsd",
+    "utilityMinusBaseline": {
+      "mean": 0.0006079356720196769,
+      "lower95": 0.0004990878530478164,
+      "upper95": 0.0007167834909915374,
+      "effectSizeCohensDz": 2.085309784599337,
+      "tStatistic": 11.421712084112961,
+      "pValueApprox": 1e-16,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.95,
+    "queuePolicy": "backfill",
+    "treatment": "utility-balanced",
+    "baseline": "first-fit",
+    "metric": "sloViolationRate",
+    "utilityMinusBaseline": {
+      "mean": -0.000612691356338152,
+      "lower95": -0.006835133619338745,
+      "upper95": 0.0056097509066624415,
+      "effectSizeCohensDz": -0.03676322167154009,
+      "tStatistic": -0.20136045796065286,
+      "pValueApprox": 0.8404167835616034,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.95,
+    "queuePolicy": "backfill",
+    "treatment": "utility-balanced",
+    "baseline": "random",
+    "metric": "responseTimeMs.p95",
+    "utilityMinusBaseline": {
+      "mean": -18.166666666666668,
+      "lower95": -66.11314464554955,
+      "upper95": 29.77981131221622,
+      "effectSizeCohensDz": -0.14146572250655237,
+      "tStatistic": -0.77483967330605,
+      "pValueApprox": 0.43843427343163666,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.95,
+    "queuePolicy": "backfill",
+    "treatment": "utility-balanced",
+    "baseline": "random",
+    "metric": "taskAttributedCostUsd",
+    "utilityMinusBaseline": {
+      "mean": 0.0006039862313729533,
+      "lower95": 0.0004919704826129777,
+      "upper95": 0.0007160019801329289,
+      "effectSizeCohensDz": 2.0131708678785274,
+      "tStatistic": 11.02659096449322,
+      "pValueApprox": 1e-16,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.95,
+    "queuePolicy": "backfill",
+    "treatment": "utility-balanced",
+    "baseline": "random",
+    "metric": "sloViolationRate",
+    "utilityMinusBaseline": {
+      "mean": 0.0038128109572128643,
+      "lower95": -0.004218511180447223,
+      "upper95": 0.011844133094872951,
+      "effectSizeCohensDz": 0.17725190530814805,
+      "tStatistic": 0.9708486689804238,
+      "pValueApprox": 0.33162363961425645,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.95,
+    "queuePolicy": "backfill",
+    "treatment": "utility-balanced",
+    "baseline": "round-robin",
+    "metric": "responseTimeMs.p95",
+    "utilityMinusBaseline": {
+      "mean": -7.966666666666667,
+      "lower95": -49.18096299254093,
+      "upper95": 33.24762965920759,
+      "effectSizeCohensDz": -0.07217078712384527,
+      "tStatistic": -0.39529568100633444,
+      "pValueApprox": 0.6926247888298656,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.95,
+    "queuePolicy": "backfill",
+    "treatment": "utility-balanced",
+    "baseline": "round-robin",
+    "metric": "taskAttributedCostUsd",
+    "utilityMinusBaseline": {
+      "mean": 0.0006464205513961268,
+      "lower95": 0.0005419208882479551,
+      "upper95": 0.0007509202145442984,
+      "effectSizeCohensDz": 2.3095796794932766,
+      "tStatistic": 12.650088888140193,
+      "pValueApprox": 1e-16,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.95,
+    "queuePolicy": "backfill",
+    "treatment": "utility-balanced",
+    "baseline": "round-robin",
+    "metric": "sloViolationRate",
+    "utilityMinusBaseline": {
+      "mean": -0.0007975727576028537,
+      "lower95": -0.0071196564102805684,
+      "upper95": 0.005524510895074861,
+      "effectSizeCohensDz": -0.04710236987450419,
+      "tStatistic": -0.2579903049221773,
+      "pValueApprox": 0.796414506155642,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.95,
+    "queuePolicy": "backfill",
+    "treatment": "utility-balanced",
+    "baseline": "least-loaded",
+    "metric": "responseTimeMs.p95",
+    "utilityMinusBaseline": {
+      "mean": -12.033333333333333,
+      "lower95": -63.38447403711422,
+      "upper95": 39.317807370447554,
+      "effectSizeCohensDz": -0.0874920387840424,
+      "tStatistic": -0.4792136324413688,
+      "pValueApprox": 0.6317866765787143,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.95,
+    "queuePolicy": "backfill",
+    "treatment": "utility-balanced",
+    "baseline": "least-loaded",
+    "metric": "taskAttributedCostUsd",
+    "utilityMinusBaseline": {
+      "mean": 0.0008955076614945038,
+      "lower95": 0.0007989559069327028,
+      "upper95": 0.0009920594160563049,
+      "effectSizeCohensDz": 3.4629149115887263,
+      "tStatistic": 18.967166117981535,
+      "pValueApprox": 1e-16,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.95,
+    "queuePolicy": "backfill",
+    "treatment": "utility-balanced",
+    "baseline": "least-loaded",
+    "metric": "sloViolationRate",
+    "utilityMinusBaseline": {
+      "mean": -0.004676012293790541,
+      "lower95": -0.011394661541063972,
+      "upper95": 0.0020426369534828894,
+      "effectSizeCohensDz": -0.259852177412409,
+      "tStatistic": -1.4232689918561086,
+      "pValueApprox": 0.1546582914818293,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.95,
+    "queuePolicy": "backfill",
+    "treatment": "utility-balanced",
+    "baseline": "best-fit",
+    "metric": "responseTimeMs.p95",
+    "utilityMinusBaseline": {
+      "mean": 2.433333333333333,
+      "lower95": -41.49281354764619,
+      "upper95": 46.35948021431285,
+      "effectSizeCohensDz": 0.020682888034953197,
+      "tStatistic": 0.11328484331097564,
+      "pValueApprox": 0.9098046371708044,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.95,
+    "queuePolicy": "backfill",
+    "treatment": "utility-balanced",
+    "baseline": "best-fit",
+    "metric": "taskAttributedCostUsd",
+    "utilityMinusBaseline": {
+      "mean": 0.00022773563566983433,
+      "lower95": 0.00013846580305089062,
+      "upper95": 0.00031700546828877807,
+      "effectSizeCohensDz": 0.9524867832015644,
+      "tStatistic": 5.216984968850296,
+      "pValueApprox": 1.822113810945325e-7,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.95,
+    "queuePolicy": "backfill",
+    "treatment": "utility-balanced",
+    "baseline": "best-fit",
+    "metric": "sloViolationRate",
+    "utilityMinusBaseline": {
+      "mean": 0.0012708450034632677,
+      "lower95": -0.005171652965822327,
+      "upper95": 0.007713342972748862,
+      "effectSizeCohensDz": 0.0736496997056357,
+      "tStatistic": 0.40339601882258264,
+      "pValueApprox": 0.6866570107250518,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.95,
+    "queuePolicy": "backfill",
+    "treatment": "utility-balanced",
+    "baseline": "power-of-two",
+    "metric": "responseTimeMs.p95",
+    "utilityMinusBaseline": {
+      "mean": 3.8333333333333335,
+      "lower95": -39.87575513877118,
+      "upper95": 47.542421805437854,
+      "effectSizeCohensDz": 0.03274443649643697,
+      "tStatistic": 0.17934866501893956,
+      "pValueApprox": 0.8576639537704476,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.95,
+    "queuePolicy": "backfill",
+    "treatment": "utility-balanced",
+    "baseline": "power-of-two",
+    "metric": "taskAttributedCostUsd",
+    "utilityMinusBaseline": {
+      "mean": 0.0007807332555700187,
+      "lower95": 0.0006889587249062553,
+      "upper95": 0.0008725077862337822,
+      "effectSizeCohensDz": 3.176239127608471,
+      "tStatistic": 17.396978182216895,
+      "pValueApprox": 1e-16,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.95,
+    "queuePolicy": "backfill",
+    "treatment": "utility-balanced",
+    "baseline": "power-of-two",
+    "metric": "sloViolationRate",
+    "utilityMinusBaseline": {
+      "mean": -0.0010732613290939488,
+      "lower95": -0.00786148700289398,
+      "upper95": 0.0057149643447060835,
+      "effectSizeCohensDz": -0.05903123843428066,
+      "tStatistic": -0.32332740887921463,
+      "pValueApprox": 0.7464474359154063,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.95,
+    "queuePolicy": "backfill",
+    "treatment": "utility-balanced",
+    "baseline": "kubernetes-filter-score",
+    "metric": "responseTimeMs.p95",
+    "utilityMinusBaseline": {
+      "mean": -26.233333333333334,
+      "lower95": -74.87679847114998,
+      "upper95": 22.41013180448332,
+      "effectSizeCohensDz": -0.2013546475107019,
+      "tStatistic": -1.1028648250011288,
+      "pValueApprox": 0.2700859617184921,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.95,
+    "queuePolicy": "backfill",
+    "treatment": "utility-balanced",
+    "baseline": "kubernetes-filter-score",
+    "metric": "taskAttributedCostUsd",
+    "utilityMinusBaseline": {
+      "mean": 0.00038182153989437965,
+      "lower95": 0.0002666576706429984,
+      "upper95": 0.0004969854091457609,
+      "effectSizeCohensDz": 1.2378751994251855,
+      "tStatistic": 6.780121701013801,
+      "pValueApprox": 1.2077006061872453e-11,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.95,
+    "queuePolicy": "backfill",
+    "treatment": "utility-balanced",
+    "baseline": "kubernetes-filter-score",
+    "metric": "sloViolationRate",
+    "utilityMinusBaseline": {
+      "mean": -0.008692918786139698,
+      "lower95": -0.013764199158857082,
+      "upper95": -0.0036216384134223137,
+      "effectSizeCohensDz": -0.6400010484386283,
+      "tStatistic": -3.5054301105679317,
+      "pValueApprox": 0.0004559579893546051,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.95,
+    "queuePolicy": "backfill",
+    "treatment": "utility-balanced",
+    "baseline": "utility-latency-first",
+    "metric": "responseTimeMs.p95",
+    "utilityMinusBaseline": {
+      "mean": -20.433333333333334,
+      "lower95": -66.21363049928115,
+      "upper95": 25.34696383261448,
+      "effectSizeCohensDz": -0.166645387439932,
+      "tStatistic": -0.9127543780503886,
+      "pValueApprox": 0.36137168864871705,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.95,
+    "queuePolicy": "backfill",
+    "treatment": "utility-balanced",
+    "baseline": "utility-latency-first",
+    "metric": "taskAttributedCostUsd",
+    "utilityMinusBaseline": {
+      "mean": -0.00008541677987557172,
+      "lower95": -0.0001542091141931722,
+      "upper95": -0.000016624445557971237,
+      "effectSizeCohensDz": -0.4635918937499903,
+      "tStatistic": -2.539197376834079,
+      "pValueApprox": 0.01111075743852541,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.95,
+    "queuePolicy": "backfill",
+    "treatment": "utility-balanced",
+    "baseline": "utility-latency-first",
+    "metric": "sloViolationRate",
+    "utilityMinusBaseline": {
+      "mean": -0.0012236528193266742,
+      "lower95": -0.007102341766346958,
+      "upper95": 0.004655036127693609,
+      "effectSizeCohensDz": -0.07771599626371577,
+      "tStatistic": -0.4256680423262433,
+      "pValueApprox": 0.6703498272888544,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.95,
+    "queuePolicy": "backfill",
+    "treatment": "utility-balanced",
+    "baseline": "utility-cost-first",
+    "metric": "responseTimeMs.p95",
+    "utilityMinusBaseline": {
+      "mean": -53.53333333333333,
+      "lower95": -95.78044458786161,
+      "upper95": -11.286222078805054,
+      "effectSizeCohensDz": -0.47310763072053147,
+      "tStatistic": -2.591317214734592,
+      "pValueApprox": 0.009560996510332043,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.95,
+    "queuePolicy": "backfill",
+    "treatment": "utility-balanced",
+    "baseline": "utility-cost-first",
+    "metric": "taskAttributedCostUsd",
+    "utilityMinusBaseline": {
+      "mean": 0.0010972219630714587,
+      "lower95": 0.0009232162808773543,
+      "upper95": 0.0012712276452655632,
+      "effectSizeCohensDz": 2.3543105392139356,
+      "tStatistic": 12.895089896996234,
+      "pValueApprox": 1e-16,
+      "samples": 30
+    }
+  },
+  {
+    "kind": "baseline",
+    "scenario": "base",
+    "loadTarget": 0.95,
+    "queuePolicy": "backfill",
+    "treatment": "utility-balanced",
+    "baseline": "utility-cost-first",
+    "metric": "sloViolationRate",
+    "utilityMinusBaseline": {
+      "mean": -0.003727106224336039,
+      "lower95": -0.010372717391936116,
+      "upper95": 0.0029185049432640373,
+      "effectSizeCohensDz": -0.2093965530125465,
+      "tStatistic": -1.1469121554879806,
+      "pValueApprox": 0.25141804032665416,
+      "samples": 30
+    }
+  }
+]
