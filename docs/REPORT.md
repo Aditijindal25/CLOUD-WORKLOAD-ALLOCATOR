@@ -18,7 +18,7 @@ The scheduler is utility-based because it ranks multiple feasible actions across
 
 The simulator uses a binary min-heap ordered by event time, event-kind priority (completion, start, arrival), then insertion sequence. Seed derivation separates arrival, duration, and resource-size streams. Dispatch reserves CPU and RAM before a start event. FIFO is the default pending policy; backfill may start later queued tasks that fit current free capacity.
 
-The metrics module derives measurements from `SimulationResult`. The harness shares fixed seeded task arrays across schedulers and writes raw/aggregate JSON and CSV, paired comparisons, and Pareto data. The dashboard runs live simulation in a Worker and displays experiment artifacts; it does not manage a real cloud.
+The metrics module derives measurements from `SimulationResult`. The harness shares fixed seeded task arrays across schedulers and writes raw/aggregate JSON and CSV, paired comparisons, and Pareto data. The default dashboard is now a simple CA allocation demo using three local VMs and the existing BestFitScheduler; the previous experiment UI modules remain in the repository but are not linked from the main page. The application does not manage a real cloud.
 
 ## 5. Experiments
 
@@ -40,6 +40,38 @@ The configured evaluation uses 30 seeds, 50%/80%/95% offered-load targets, FIFO 
 <!-- GENERATED_RESULTS:END -->
 
 Targets are calibrated offered loads, not measured utilization. The 95% FIFO case is overloaded; backfill improves response behavior but does not eliminate SLO violations. Best-fit or power-of-two can beat balanced utility in some high-load comparisons. Cost-first trades response time for reduced task-attributed cost. These results are simulator-specific and synthetic, not cloud service guarantees.
+
+### Runtime Prediction and Tuning
+
+<!-- GENERATED_LEARNING:START -->
+
+Training seeds: 30; disjoint held-out seeds: 30. Tuned weights minimize the documented training-only normalized cost/p95 objective over 16 candidates.
+
+| Queue    | Scheduler          |         p95 response (95% CI) |               Task cost (95% CI) | SLO violations (95% CI) |
+| -------- | ------------------ | ----------------------------: | -------------------------------: | ----------------------: |
+| fifo     | best-fit           | 2,555.1 ms [2,455.0, 2,655.3] | $0.055746 [$0.050067, $0.061426] | 19.25% [15.77%, 22.73%] |
+| fifo     | predictive-learned | 2,558.2 ms [2,438.2, 2,678.2] | $0.056456 [$0.050670, $0.062242] | 20.79% [16.85%, 24.74%] |
+| fifo     | predictive-noisy   | 2,549.0 ms [2,424.2, 2,673.8] | $0.056460 [$0.050661, $0.062259] | 20.48% [16.60%, 24.35%] |
+| fifo     | predictive-perfect | 2,551.3 ms [2,439.5, 2,663.2] | $0.056508 [$0.050740, $0.062277] | 20.43% [16.84%, 24.03%] |
+| fifo     | utility-balanced   | 2,551.3 ms [2,439.5, 2,663.2] | $0.056508 [$0.050740, $0.062277] | 20.43% [16.84%, 24.03%] |
+| fifo     | utility-tuned      | 2,658.9 ms [2,567.4, 2,750.5] | $0.053050 [$0.047629, $0.058471] | 20.73% [17.34%, 24.12%] |
+| backfill | best-fit           | 2,349.2 ms [2,305.9, 2,392.5] | $0.055597 [$0.049899, $0.061294] |    7.07% [6.00%, 8.15%] |
+| backfill | predictive-learned | 2,299.8 ms [2,249.8, 2,349.8] | $0.056486 [$0.050705, $0.062267] |    7.62% [6.48%, 8.75%] |
+| backfill | predictive-noisy   | 2,297.4 ms [2,250.7, 2,344.1] | $0.056451 [$0.050676, $0.062226] |    7.44% [6.37%, 8.50%] |
+| backfill | predictive-perfect | 2,302.2 ms [2,250.8, 2,353.5] | $0.056575 [$0.050765, $0.062385] |    7.22% [6.17%, 8.26%] |
+| backfill | utility-balanced   | 2,302.2 ms [2,250.8, 2,353.5] | $0.056575 [$0.050765, $0.062385] |    7.22% [6.17%, 8.26%] |
+| backfill | utility-tuned      | 2,429.8 ms [2,392.9, 2,466.6] | $0.052801 [$0.047389, $0.058213] |    7.43% [6.36%, 8.50%] |
+
+| Held-out prediction mode | MAE (ms) |     R² |  Tasks |
+| ------------------------ | -------: | -----: | -----: |
+| learned                  |    514.0 | -0.073 | 48,352 |
+
+Selected training-only weights: latency 0.033, cost 0.522, fragmentation 0.229, SLO risk 0.216.
+<!-- GENERATED_LEARNING:END -->
+
+Predictive scheduling substitutes estimates only when scoring a placement. Actual simulated execution continues to use true generated duration. Training/test seed ranges are disjoint; random weight candidates are optimized on training seeds and evaluated only on held-out seeds.
+
+See [ADR 0007](adr/0007-runtime-prediction-and-weight-tuning.md) for feature/split definitions and the objective.
 
 ## 7. Conclusion
 

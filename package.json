@@ -7,14 +7,7 @@
     "node": ">=20"
   },
   "scripts": {
-    "sim": "tsx src/index.ts",
-    "experiments": "tsx src/experiments/run.ts && node scripts/update-docs-from-results.mjs",
-    "benchmark": "tsx src/experiments/benchmark.ts && node scripts/update-docs-from-results.mjs",
-    "docs:results": "node scripts/update-docs-from-results.mjs",
-    "copy:dashboard-results": "node apps/dashboard/scripts/copy-results.mjs",
-    "predev": "npm run copy:dashboard-results",
     "dev": "next dev apps/dashboard --webpack",
-    "prebuild": "npm run copy:dashboard-results",
     "build": "next build apps/dashboard --webpack",
     "start": "next start apps/dashboard --hostname 0.0.0.0 --port 3000",
     "test": "vitest run",
